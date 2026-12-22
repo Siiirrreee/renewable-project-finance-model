@@ -1,0 +1,5 @@
+numpy
+numpy-financial
+matplotlib
+openpyxl
+pytest
