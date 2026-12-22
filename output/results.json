@@ -1,0 +1,142 @@
+{
+  "base": {
+    "capex_$m": 286.0,
+    "debt_$m": 117.44502237507685,
+    "gearing_%": 41.06469313813876,
+    "equity_$m": 170.02304040461163,
+    "itc_cash_$m": 78.936,
+    "year1_gen_gwh": 450.96479999999997,
+    "year1_revenue_$m": 23.4501696,
+    "year1_ebitda_$m": 17.620169599999997,
+    "unlevered_irr_%": 6.108345908621815,
+    "equity_irr_%": 6.616727813896173,
+    "npv_unlevered_$m": -24.287115051031847,
+    "min_dscr": 1.2999999999999998,
+    "avg_dscr": 1.3000000000000003,
+    "lcoe_$mwh": 71.38822364593705
+  },
+  "breakevens": {
+    "ppa_for_hurdle": 58.22479248046875,
+    "capex_for_hurdle": 0.9737182756325304,
+    "ppa_for_hurdle_no_itc": 106.34253165648104
+  },
+  "monte_carlo": {
+    "paths": 5000,
+    "irr_undefined_paths": 1,
+    "equity_irr_p50_%": 6.5254561379546105,
+    "equity_irr_p90_%": 4.482306135409115,
+    "equity_irr_p10_%": 8.282994462863215,
+    "prob_irr_below_hurdle_%": 96.58,
+    "min_dscr_p90": 1.0242737478713448,
+    "prob_dscr_below_1_%": 6.140000000000001,
+    "npv_p90_$m": -41.905814076764734
+  },
+  "scenarios": [
+    {
+      "scenario": "Base case (ITC 30%, PPA $52)",
+      "equity_irr_%": 6.616727813896173,
+      "unlevered_irr_%": 6.108345908621815,
+      "npv_unlevered_$m": -24.287115051031847,
+      "debt_$m": 117.44502237507685,
+      "min_dscr": 1.2999999999999998
+    },
+    {
+      "scenario": "No tax credit",
+      "equity_irr_%": 2.717467632992032,
+      "unlevered_irr_%": 3.3854466959377216,
+      "npv_unlevered_$m": -90.31656023788112,
+      "debt_$m": 117.44502237507685,
+      "min_dscr": 1.2999999999999998
+    },
+    {
+      "scenario": "Capex +15% (tariffs / supply chain)",
+      "equity_irr_%": 4.627362843355232,
+      "unlevered_irr_%": 4.835709261812471,
+      "npv_unlevered_$m": -51.962944670970195,
+      "debt_$m": 115.89358201404553,
+      "min_dscr": 1.3
+    },
+    {
+      "scenario": "Merchant tail -30% (cannibalization)",
+      "equity_irr_%": 4.035159947606859,
+      "unlevered_irr_%": 4.593817945287348,
+      "npv_unlevered_$m": -41.724922124562546,
+      "debt_$m": 117.44502237507685,
+      "min_dscr": 1.2999999999999998
+    },
+    {
+      "scenario": "Shorter PPA (10 yr) + merchant",
+      "equity_irr_%": 5.856439961556181,
+      "unlevered_irr_%": 5.745015976148737,
+      "npv_unlevered_$m": -30.21473324056666,
+      "debt_$m": 92.30443833710326,
+      "min_dscr": 1.3
+    },
+    {
+      "scenario": "Upside: PPA $58, capex $1.00",
+      "equity_irr_%": 11.828650351499071,
+      "unlevered_irr_%": 8.181265325638986,
+      "npv_unlevered_$m": 10.82951754951704,
+      "debt_$m": 137.39528664652377,
+      "min_dscr": 1.2999999999999998
+    }
+  ],
+  "tornado": [
+    {
+      "driver": "Capacity factor (24% / 28%)",
+      "downside": 4.9697526997288355,
+      "upside": 8.466338424633557,
+      "base": 6.616727813896173,
+      "swing": 3.4965857249047216
+    },
+    {
+      "driver": "Capex $/Wdc (0.99 / 1.21)",
+      "downside": 5.201200566132336,
+      "upside": 8.622516345023135,
+      "base": 6.616727813896173,
+      "swing": 3.421315778890799
+    },
+    {
+      "driver": "Merchant price $/MWh (25 / 43)",
+      "downside": 4.606501969625909,
+      "upside": 7.9481688978285225,
+      "base": 6.616727813896173,
+      "swing": 3.3416669282026135
+    },
+    {
+      "driver": "PPA price $/MWh (47 / 57)",
+      "downside": 5.257802718405635,
+      "upside": 8.446166028751056,
+      "base": 6.616727813896173,
+      "swing": 3.188363310345421
+    },
+    {
+      "driver": "Fixed opex $/kWac-yr (26 / 18)",
+      "downside": 5.54670732470548,
+      "upside": 7.708153058960421,
+      "base": 6.616727813896173,
+      "swing": 2.161445734254941
+    },
+    {
+      "driver": "Debt rate (7.5% / 5.5%)",
+      "downside": 6.123110575043045,
+      "upside": 7.228317561749575,
+      "base": 6.616727813896173,
+      "swing": 1.1052069867065306
+    },
+    {
+      "driver": "Degradation (0.7% / 0.3%)",
+      "downside": 6.130934514773645,
+      "upside": 7.097907147632609,
+      "base": 6.616727813896173,
+      "swing": 0.9669726328589645
+    },
+    {
+      "driver": "ITC transfer price (0.88 / 0.95)",
+      "downside": 6.337469629690595,
+      "upside": 6.835862216211419,
+      "base": 6.616727813896173,
+      "swing": 0.49839258652082385
+    }
+  ]
+}
